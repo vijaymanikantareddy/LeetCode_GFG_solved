@@ -473,6 +473,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0096-unique-binary-search-trees](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0096-unique-binary-search-trees) |
 | [0162-find-peak-element](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0162-find-peak-element) |
 | [0275-h-index-ii](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0611-valid-triangle-number) |
@@ -972,4 +973,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vijaymanikantareddy/LeetCode_GFG_solved/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
